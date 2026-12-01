@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+  <defs>
+    <linearGradient id="wave"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+  </defs>
+  <path d="M0 22 Q300 85 600 30 T1200 22 V70 H0Z" fill="url(#wave)"/>
+</svg>

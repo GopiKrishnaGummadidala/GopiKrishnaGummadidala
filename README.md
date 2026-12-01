@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=200&section=header&text=Gopikrishna%20Gummadidala&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Full-Stack%20Engineer%20%C2%B7%20React%20%26%20Angular%20%C2%B7%20.NET%20%26%20Node.js%20%C2%B7%20AI%20Agents&descSize=16&descAlignY=56" alt="Gopikrishna Gummadidala — Senior Full-Stack Engineer, React and Angular, .NET and Node.js, AI Agents" width="100%" />
+  <img src="assets/profile-header.svg" alt="Gopikrishna Gummadidala — Senior Full-Stack Engineer, React and Angular, .NET and Node.js, AI Agents" width="100%" />
 </p>
 
 <p align="center">
@@ -63,5 +63,5 @@ I'm available for remote engagements or on-site work in Hamburg:
 [Email me](mailto:gopikrishna.gummadidala@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/gopikrishna-gummadidala) to discuss a role or project.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=100&section=footer" alt="" width="100%" />
+  <img src="assets/profile-footer.svg" alt="" width="100%" />
 </p>
