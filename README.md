@@ -1,102 +1,66 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=200&section=header&text=Gopikrishna%20Gummadidala&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Full-Stack%20Engineer%20%C2%B7%20TypeScript%20%C2%B7%20Node.js%20%C2%B7%20Angular%20%C2%B7%20React%20%C2%B7%20.NET%20%C2%B7%20AI%20Agents&descSize=16&descAlignY=56" alt="Gopikrishna Gummadidala" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://gopikrishna-gummadidala.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=640&lines=13%2B+years+shipping+enterprise+software;TypeScript+%C2%B7+Node.js+%C2%B7+Angular+%C2%B7+React+%C2%B7+.NET;Building+production+AI+agents+with+Claude+%26+OpenAI;Based+in+Hamburg%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA" alt="Typing intro" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=200&section=header&text=Gopikrishna%20Gummadidala&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Full-Stack%20Engineer%20%C2%B7%20React%20%26%20Angular%20%C2%B7%20.NET%20%26%20Node.js%20%C2%B7%20AI%20Agents&descSize=16&descAlignY=56" alt="Gopikrishna Gummadidala — Senior Full-Stack Engineer, React and Angular, .NET and Node.js, AI Agents" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://gopikrishna-gummadidala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/gopikrishna-gummadidala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gopikrishna.gummadidala@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-22C55E?style=for-the-badge" alt="Open to work" />
-  <img src="https://img.shields.io/badge/Available%20for%20freelance-F59E0B?style=for-the-badge" alt="Available for freelance" />
 </p>
-
----
 
 ### 👋 About me
 
-I build scalable enterprise applications across TypeScript, JavaScript, Node.js and .NET — and increasingly, AI-powered agents that automate complex engineering workflows. I value clean, maintainable architecture and pragmatic engineering decisions, lead cross-functional teams, and ship across REST, GraphQL, microservices, event-driven systems and IoT integrations.
+I'm a **Senior Full-Stack Engineer with 13+ years of experience**, building enterprise applications and AI automation with **React and Angular**, TypeScript, .NET, and Node.js. Based in **Hamburg, Germany**, I work across frontend architecture, backend services, and production delivery, and lead cross-functional teams.
 
-- 🚢 **Most recently:** Software Engineer at **Softship GmbH** (WiseTech Global group), Hamburg, building enterprise liner-shipping software used by 120+ clients worldwide
-- 🤖 **Proudest build:** an autonomous **AI bug-tracking agent** (Claude + OpenAI, NestJS orchestration, Python) that cut manual triage by **~50%**
-- ⚡ **Performance:** led an AngularJS → Angular/React migration: **~40%** faster load time, **~60%** smaller bundle
-- 💼 **Freelance:** delivered multiple freelance projects alongside full-time roles, owning the full lifecycle from requirements and architecture to deployment and production support
-- 🎓 Microsoft certified: **MCP · MCSA · MCSD**
-- 📍 Hamburg, Germany · German Permanent Residence · available immediately for full-time roles, freelance and contract projects
+Most recently, I worked at **Softship GmbH (WiseTech Global group)** on enterprise liner-shipping software used by **120+ clients worldwide**.
 
-### 🤝 Hire me for freelance work
+📍 German Permanent Residence · Available immediately for full-time roles, freelance, and contract projects.
 
-I'm available for freelance and contract projects, remote or on-site in Hamburg. Typical engagements:
+### 🎯 Selected engineering impact
 
-- **Full-stack web apps:** Angular, React or Next.js front ends on .NET or Node.js/NestJS APIs
-- **AI agents & LLM integrations:** Claude/OpenAI-powered automation, MCP tools, internal copilots
-- **Modernization:** AngularJS → Angular/React migrations, performance tuning, legacy .NET upgrades
-- **APIs & integrations:** REST/GraphQL, payments, messaging with RabbitMQ
+- **AI automation:** built an autonomous bug-tracking agent using Claude and OpenAI, with NestJS orchestration and Python, reducing manual triage by **~50%**.
+- **Frontend modernization:** led an AngularJS → Angular/React migration, achieving **~40% faster load times** and **~60% smaller bundles**.
+- **End-to-end ownership:** delivered freelance projects from requirements and architecture through deployment and production support, alongside full-time engineering roles.
 
-📬 [Email me](mailto:gopikrishna.gummadidala@gmail.com) or reach out on [LinkedIn](https://linkedin.com/in/gopikrishna-gummadidala).
+### 🚀 Selected projects
 
-### 🛠️ Tech I work with
+**AI engineering demo:** [Issue triage with structured AI output](demos/issue-triage/README.md) — a runnable Python demonstration with an offline walkthrough and optional live OpenAI inference. Produces evidence, priority, follow-up questions, and next steps for human review. [Inspect the example](demos/issue-triage/sample.json). This is a new portfolio demo, separate from the production work above.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,tailwind,dotnet,cs,nodejs,nestjs,python,fastapi&perline=11" alt="Frontend and backend" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,rabbitmq,graphql,azure,aws,gcp,docker,terraform,cypress,jest&perline=13" alt="Data, cloud and testing" />
-</p>
+| Project | Focus | What it demonstrates |
+| --- | --- | --- |
+| [**React full-stack app**](https://github.com/GopiKrishnaGummadidala/ReactExpressApp) | React · Redux · Express · MongoDB | Connecting a React client and application state to a Node.js backend. |
+| [**Angular authentication app**](https://github.com/GopiKrishnaGummadidala/angularJWT-DOTNET-Core) | Angular · ASP.NET Core · JWT | Token-based authentication across an Angular frontend and .NET API. |
+| [**Personal portfolio**](https://github.com/GopiKrishnaGummadidala/gopikrishna-portfolio) | Next.js · TypeScript · Tailwind · Framer Motion | My professional portfolio, with a [live site](https://gopikrishna-gummadidala.vercel.app). |
+| [**Angular state management**](https://github.com/GopiKrishnaGummadidala/ngxs-sample) | Angular · NgXS | CRUD workflows with centralized application state. |
+
+### 🛠️ Technology toolkit
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/NgXS-3F51B5?style=flat-square" alt="NgXS" />
-  <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
+  <img src="https://skillicons.dev/icons?i=react,angular,ts,dotnet,nodejs,nestjs,python,docker&perline=8" alt="React, Angular, TypeScript, .NET, Node.js, NestJS, Python, Docker" />
 </p>
 
-| Category | Technologies |
+| Area | Technologies |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, C# |
-| **Frontend** | Angular, React, Next.js |
-| **Backend** | Node.js, NestJS, ASP.NET Core |
-| **AI engineering** | Claude, OpenAI, MCP, AI agents |
-| **Architecture** | Microservices, REST, GraphQL, event-driven |
-| **Messaging** | RabbitMQ |
-| **Cloud & DevOps** | Azure, AWS, Docker, GitHub Actions |
-| **Databases** | SQL Server, PostgreSQL, MongoDB, Redis |
+| **Frontend** | React, Angular, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| **Backend** | C# / ASP.NET Core, Node.js / NestJS, Python / FastAPI |
+| **AI engineering** | Claude, OpenAI, Model Context Protocol (MCP), AI agents |
+| **Architecture & integrations** | Microservices, REST, GraphQL, event-driven systems, RabbitMQ |
+| **Data** | SQL Server, PostgreSQL, MongoDB, Redis, Elasticsearch |
+| **Cloud & delivery** | Azure, AWS, GCP, Docker, Terraform, GitHub Actions |
+| **Testing** | Playwright, Cypress, Jest, NUnit, TDD |
 
-### 📊 Skills at a glance
+**Microsoft certifications:** Microsoft Certified Professional (MCP) · Microsoft Certified Solutions Associate (MCSA) · Microsoft Certified Solutions Developer (MCSD).
 
-<p align="center">
-  <img src="assets/skills-radar.svg" alt="Skill areas radar chart" width="49%" />
-  <img src="assets/skills-bars.svg" alt="Core skills bar chart" width="49%" />
-</p>
+### 🤝 Work with me
 
-### 🚀 Featured repos
+I'm available for remote engagements or on-site work in Hamburg:
 
-| Project | What it shows |
-| --- | --- |
-| [**gopikrishna-portfolio**](https://github.com/GopiKrishnaGummadidala/gopikrishna-portfolio) | My [personal site](https://gopikrishna-gummadidala.vercel.app): Next.js · TypeScript · Tailwind · Framer Motion |
-| [**angularJWT-DOTNET-Core**](https://github.com/GopiKrishnaGummadidala/angularJWT-DOTNET-Core) | Token-based auth with ASP.NET Core + Angular |
-| [**GroupChat**](https://github.com/GopiKrishnaGummadidala/GroupChat) | Group chat over RabbitMQ in C# |
-| [**ngxs-sample**](https://github.com/GopiKrishnaGummadidala/ngxs-sample) | CRUD with NgXS state management in Angular |
-| [**progressive-web-app**](https://github.com/GopiKrishnaGummadidala/progressive-web-app) | Installable, offline-capable Angular PWA with a service worker |
-| [**RxJs-Angular**](https://github.com/GopiKrishnaGummadidala/RxJs-Angular) | Building Angular apps the reactive way |
-| [**ReactExpressApp**](https://github.com/GopiKrishnaGummadidala/ReactExpressApp) | React + Redux client with an Express/MongoDB backend |
+- **Full-stack applications:** React or Angular frontends with .NET or Node.js APIs.
+- **AI agents and integrations:** workflow automation, internal copilots, and MCP tools powered by Claude or OpenAI.
+- **Modernization:** AngularJS migrations to Angular or React, frontend performance tuning, and legacy .NET upgrades.
+- **APIs and integrations:** REST, GraphQL, payments, and messaging.
 
-### 💬 Ask me about
-
-- 🤖 **AI engineering:** production LLM agents, Claude & OpenAI integrations, MCP tools, internal copilots
-- 🎨 **Frontend:** React, Next.js, Angular, TypeScript, Tailwind CSS, runtime UI customization frameworks
-- ⚙️ **Backend:** Node.js, NestJS, C# / .NET, Python / FastAPI, REST & GraphQL APIs at scale
-- 🏗️ **Architecture:** microservices, event-driven systems with RabbitMQ, legacy modernization (AngularJS → Angular/React)
-- 🗄️ **Data:** SQL Server, PostgreSQL, MongoDB, Redis, Elasticsearch
-- ☁️ **Cloud & DevOps:** Azure, AWS, GCP, Docker, Terraform, CI/CD
-- 🧪 **Testing:** Playwright, Cypress, Jest, NUnit, TDD
+[Email me](mailto:gopikrishna.gummadidala@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/gopikrishna-gummadidala) to discuss a role or project.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=100&section=footer" alt="" width="100%" />

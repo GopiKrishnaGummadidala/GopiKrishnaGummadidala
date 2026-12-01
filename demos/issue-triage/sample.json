@@ -1,0 +1,14 @@
+{
+  "issue": {
+    "title": "Order confirmation fails after submitting checkout",
+    "body": "On staging, submitting checkout returns HTTP 500 from POST /api/orders. Reproduced in both our React and Angular clients using the same test account. Expected: an order confirmation. Actual: an error banner. Production impact and server logs are not yet available."
+  },
+  "illustrative_triage": {
+    "summary": "Checkout fails on staging in both clients; production impact is unknown.",
+    "priority": "P2",
+    "component": "backend",
+    "evidence": ["HTTP 500 from POST /api/orders", "Reproduced in both our React and Angular clients"],
+    "questions": ["Is production affected?", "What request ID and sanitized server logs accompany the failure?", "Does this affect other test accounts?"],
+    "next_steps": ["Reproduce with a test account and capture the request ID.", "Inspect the corresponding API logs; backend classification is a hypothesis, not a confirmed root cause.", "Add a regression test after confirming the cause."]
+  }
+}
