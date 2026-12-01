@@ -36,7 +36,44 @@ Most recently, I worked at **Softship GmbH (WiseTech Global group)** on enterpri
 ### 🛠️ Technology toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,ts,dotnet,nodejs,nestjs,python,docker&perline=8" alt="React, Angular, TypeScript, .NET, Node.js, NestJS, Python, Docker" />
+  <strong>Frontend</strong><br/>
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,ts,js,tailwind&amp;perline=6" alt="React, Angular, Next.js, TypeScript, JavaScript, Tailwind CSS" />
+</p>
+
+<p align="center">
+  <strong>Backend</strong><br/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs,python,fastapi&amp;perline=6" alt="C#, .NET, Node.js, NestJS, Python, FastAPI" />
+</p>
+
+<p align="center">
+  <strong>Data and integrations</strong><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,rabbitmq,graphql&amp;perline=6" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, RabbitMQ, GraphQL" />
+</p>
+
+<p align="center">
+  <strong>Cloud and delivery</strong><br/>
+  <img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,terraform,githubactions&amp;perline=6" alt="Azure, AWS, GCP, Docker, Terraform, GitHub Actions" />
+</p>
+
+<p align="center">
+  <strong>Testing</strong><br/>
+  <img src="https://skillicons.dev/icons?i=cypress,jest&amp;perline=6" alt="Cypress, Jest" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&amp;logo=anthropic&amp;logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/AI%20agents-0F766E?style=flat-square" alt="AI agents" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" />
+  <img src="https://img.shields.io/badge/NUnit-2563EB?style=flat-square" alt="NUnit" />
+  <img src="https://img.shields.io/badge/TDD-475569?style=flat-square" alt="TDD" />
+  <img src="https://img.shields.io/badge/NgXS-3F51B5?style=flat-square" alt="NgXS" />
+  <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&amp;logo=blazor&amp;logoColor=white" alt="Blazor" />
+  <img src="https://img.shields.io/badge/Microservices-0F172A?style=flat-square" alt="Microservices" />
+  <img src="https://img.shields.io/badge/REST-0369A1?style=flat-square" alt="REST" />
+  <img src="https://img.shields.io/badge/Event--driven%20systems-7C3AED?style=flat-square" alt="Event-driven systems" />
 </p>
 
 | Area | Technologies |
