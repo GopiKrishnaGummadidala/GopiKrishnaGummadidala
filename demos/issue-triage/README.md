@@ -1,4 +1,4 @@
-# AI issue-triage demo
+# AI Bug Tracker — workflow and triage demo
 
 A small, inspectable Python demo that turns an issue report into a structured triage
 recommendation: priority, component, supporting evidence, follow-up questions, and
@@ -7,6 +7,55 @@ diagnostic next steps. React and Angular reports use identical triage criteria.
 This is a new portfolio demonstration, **not the production agent mentioned in my
 profile**. It does not substantiate the production project's reported ~50% reduction
 in manual triage. No production code, customer data, or benchmark results are included.
+
+## Production workflow
+
+The following describes my production AI Bug Tracker implementation. It is an
+architecture overview based on my engineering experience, not a feature list for
+the public Python demo below.
+
+- **Inputs:** production bug documents from a configured folder, or Jira tickets
+  labeled `AIBUGTracker`.
+- **Orchestration:** LangGraph coordinates processing and logging around OpenAI
+  API requests and responses.
+- **Data protection:** masking and guardrails handle sensitive client data before
+  an API request. If the checks still detect sensitive data, the workflow pauses
+  for explicit developer confirmation before contacting OpenAI.
+- **Traceability:** each processing step is documented and logged for human
+  developer review, including the request/response stages.
+- **Developer interaction:** the agent analyzes reports and answers follow-up
+  questions within the same session, with human review throughout the workflow.
+
+```mermaid
+flowchart TD
+    F[Configured folder: bug documents] --> I[Ingest report]
+    J[Jira label: AIBUGTracker] --> I
+    I --> L[LangGraph workflow]
+    L --> M[Masking and data guardrails]
+    M --> S{Sensitive data still detected?}
+    S -->|Yes| H[Pause for developer review and confirmation]
+    H -->|Revise input| M
+    H -->|Explicitly approve request| Q[Log pre-request stage]
+    S -->|No| Q
+    Q --> O[OpenAI analysis]
+    O --> R[Log response stage]
+    R --> D[Human developer review]
+    D -->|Follow-up question| L
+```
+
+The diagram summarizes the processing path; documentation and logging accompany
+each step. It does not imply that raw sensitive data belongs in logs or that human
+confirmation automatically makes a payload safe to disclose.
+
+### Public demo scope
+
+The runnable demo implements JSON input, a structured OpenAI response, local
+output validation, and recommendations for human review. It **does not implement**
+folder monitoring, Jira ingestion, LangGraph orchestration, automated masking,
+sensitive-data guardrails, approval checkpoints, persistent conversation sessions,
+or a production audit log. Use only synthetic or manually sanitized data with
+`--live`. Those production features are described above rather than simulated as
+working integrations.
 
 ## Try it without credentials
 

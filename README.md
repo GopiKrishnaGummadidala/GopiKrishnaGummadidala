@@ -19,6 +19,7 @@ Most recently, I worked at **Softship GmbH (WiseTech Global group)** on enterpri
 ### 🎯 Selected engineering impact
 
 - **AI automation:** built an autonomous bug-tracking agent using Claude and OpenAI, with NestJS orchestration and Python, reducing manual triage by **~50%**.
+- **AI workflow:** processed production bug documents and Jira tickets labeled `AIBUGTracker`, using LangGraph, sensitive-data masking and guardrails, developer confirmation when sensitive data is detected, and documented request/response logging for human review. [Workflow overview and public demo](demos/issue-triage/README.md).
 - **Frontend modernization:** led an AngularJS → Angular/React migration, achieving **~40% faster load times** and **~60% smaller bundles**.
 - **End-to-end ownership:** delivered freelance projects from requirements and architecture through deployment and production support, alongside full-time engineering roles.
 
