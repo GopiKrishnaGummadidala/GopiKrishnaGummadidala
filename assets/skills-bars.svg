@@ -39,8 +39,8 @@
 <text class="muted" x="434" y="131">92%</text>
 <text class="label" x="24" y="159.5">React / Next.js</text>
 <rect class="track" x="200" y="149.5" width="224" height="12" rx="6"/>
-<rect class="bar" style="animation-delay:0.24s" x="200" y="149.5" width="190.4" height="12" rx="6" fill="url(#accent)"/>
-<text class="muted" x="434" y="159.5">85%</text>
+<rect class="bar" style="animation-delay:0.24s" x="200" y="149.5" width="212.8" height="12" rx="6" fill="url(#accent)"/>
+<text class="muted" x="434" y="159.5">95%</text>
 <text class="label" x="24" y="188">Node.js / NestJS</text>
 <rect class="track" x="200" y="178" width="224" height="12" rx="6"/>
 <rect class="bar" style="animation-delay:0.32s" x="200" y="178" width="190.4" height="12" rx="6" fill="url(#accent)"/>

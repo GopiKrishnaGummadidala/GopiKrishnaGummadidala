@@ -34,6 +34,15 @@ Most recently, I worked at **Softship GmbH (WiseTech Global group)** on enterpri
 | [**Personal portfolio**](https://github.com/GopiKrishnaGummadidala/gopikrishna-portfolio) | Next.js · TypeScript · Tailwind · Framer Motion | My professional portfolio, with a [live site](https://gopikrishna-gummadidala.vercel.app). |
 | [**Angular state management**](https://github.com/GopiKrishnaGummadidala/ngxs-sample) | Angular · NgXS | CRUD workflows with centralized application state. |
 
+### 📊 Skills at a glance
+
+<p align="center">
+  <img src="assets/skills-radar.svg" alt="Self-assessed skill areas radar chart" width="49%" />
+  <img src="assets/skills-bars.svg" alt="Self-assessed core skill percentages; React and Angular equally rated" width="49%" />
+</p>
+
+Percentages reflect my self-assessment of proficiency.
+
 ### 🛠️ Technology toolkit
 
 <p align="center">

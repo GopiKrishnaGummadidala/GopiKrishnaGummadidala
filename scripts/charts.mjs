@@ -18,7 +18,7 @@ const skills = [
   ["Angular", 95],
   ["TypeScript", 95],
   ["C# / .NET", 92],
-  ["React / Next.js", 85],
+  ["React / Next.js", 95],
   ["Node.js / NestJS", 85],
   ["SQL Server / PostgreSQL", 85],
   ["AI agents (Claude, OpenAI)", 85],
