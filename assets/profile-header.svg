@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
   <title id="title">Gopikrishna Gummadidala</title>
-  <desc id="desc">Senior Full-Stack Engineer. React and Angular. .NET and Node.js. AI Agents.</desc>
+  <desc id="desc">Senior Fullstack Software Engineer. TypeScript, Next.js, NestJS. React and Angular. .NET and Node.js. AI Agents.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f172a"/>
@@ -12,7 +12,7 @@
   <circle cx="70" cy="270" r="130" fill="#38bdf8" opacity=".08"/>
   <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
     <text x="600" y="96" font-size="46" font-weight="700" fill="#ffffff">Gopikrishna Gummadidala</text>
-    <text x="600" y="143" font-size="25" fill="#bae6fd">Senior Full-Stack Engineer</text>
+    <text x="600" y="143" font-size="24" fill="#bae6fd">Senior Fullstack Software Engineer · TypeScript · Next.js · NestJS</text>
     <text x="600" y="186" font-size="23" fill="#ffffff">React &amp; Angular · .NET &amp; Node.js · AI Agents</text>
     <text x="600" y="230" font-size="18" fill="#cbd5e1">13+ years of engineering experience · Hamburg, Germany</text>
   </g>

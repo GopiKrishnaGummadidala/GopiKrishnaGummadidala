@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-header.svg" alt="Gopikrishna Gummadidala — Senior Full-Stack Engineer, React and Angular, .NET and Node.js, AI Agents" width="100%" />
+  <img src="assets/profile-header.svg" alt="Gopikrishna Gummadidala — Senior Fullstack Software Engineer, TypeScript, Next.js, NestJS, React and Angular, .NET and Node.js, AI Agents" width="100%" />
 </p>
 
 <p align="center">
